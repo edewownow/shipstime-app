@@ -1,14 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About — ShipsTime</title>
-    <meta name="description" content="ShipsTime — accurate ship time for cruise ship crew. Alarms, HUPS schedule, port guides, Ships Meet and more. Free on Google Play.">
-    <meta name="keywords" content="cruise ship time, ship time app, cruise crew app, maritime app, ship alarm, cruise schedule, ship time Android, cruise ship crew tools">
+    <meta name="description"
+        content="ShipsTime — accurate ship time for cruise ship crew. Alarms, HUPS schedule, port guides, Ships Meet and more. Free on Google Play.">
+    <meta name="keywords"
+        content="cruise ship time, ship time app, cruise crew app, maritime app, ship alarm, cruise schedule, ship time Android, cruise ship crew tools">
     <meta name="author" content="Edwin Vallejos">
     <meta property="og:title" content="ShipsTime — Ship Time for Cruise Crew">
-    <meta property="og:description" content="The personal ship time assistant for cruise ship crew. Free on Google Play.">
+    <meta property="og:description"
+        content="The personal ship time assistant for cruise ship crew. Free on Google Play.">
     <meta property="og:url" content="https://shipstime.app/about.html">
     <meta property="og:image" content="https://shipstime.app/assets/shipstime-og.png" />
     <meta property="og:image:width" content="1200" />
@@ -18,9 +22,12 @@
     <link rel="canonical" href="https://shipstime.app/about.html">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
     <nav class="nav">
@@ -34,6 +41,7 @@
                 <li><a href="features.html">Features</a></li>
                 <li><a href="about.html" class="active">About</a></li>
                 <li><a href="support.html">Support</a></li>
+                <li><a href="partners.html">Partners</a></li>
             </ul>
         </div>
     </nav>
@@ -51,89 +59,158 @@
             <article class="article">
                 <p class="article__lead">The idea came from frustration.</p>
 
-                <p>Edwin Vallejos has spent 28 years working as a waiter on cruise ships. He knows the rhythm of life at sea better than most — the early morning shifts, the port days, the quiet hours between duties when the ocean stretches out in every direction and the ship hums steadily toward the next destination.</p>
+                <p>Edwin Vallejos has spent 28 years working as a waiter on cruise ships. He knows the rhythm of life at
+                    sea better than most — the early morning shifts, the port days, the quiet hours between duties when
+                    the ocean stretches out in every direction and the ship hums steadily toward the next destination.
+                </p>
 
                 <p>He also knows the peculiar problem that every crew member lives with: ship time.</p>
 
-                <p>Cruise ships operate on their own clocks. As a vessel crosses time zones, the ship's time shifts — sometimes forward, sometimes back — to align with the next port of call. Your phone, connected to cellular networks and GPS satellites, has its own opinion about what time it is. The two rarely agree. For passengers, this is a minor inconvenience. For crew members managing work schedules, alarms, and communications with family back home, it is a persistent source of confusion.</p>
+                <p>Cruise ships operate on their own clocks. As a vessel crosses time zones, the ship's time shifts —
+                    sometimes forward, sometimes back — to align with the next port of call. Your phone, connected to
+                    cellular networks and GPS satellites, has its own opinion about what time it is. The two rarely
+                    agree. For passengers, this is a minor inconvenience. For crew members managing work schedules,
+                    alarms, and communications with family back home, it is a persistent source of confusion.</p>
 
-                <blockquote>"I needed something that just worked," Edwin says. "Something that understood ship time."</blockquote>
+                <blockquote>"I needed something that just worked," Edwin says. "Something that understood ship time."
+                </blockquote>
 
                 <p>So he built it himself.</p>
 
                 <h2>Learning to Code at Sea</h2>
 
-                <p>Edwin is not a software engineer. He has no formal training in computer science, no background in mobile development, no team of developers behind him. What he has is curiosity, discipline, and the kind of practical intelligence that comes from decades of managing complex service operations in demanding environments.</p>
+                <p>Edwin is not a software engineer. He has no formal training in computer science, no background in
+                    mobile development, no team of developers behind him. What he has is curiosity, discipline, and the
+                    kind of practical intelligence that comes from decades of managing complex service operations in
+                    demanding environments.</p>
 
-                <p>He started learning React Native — a framework for building Android and iOS applications — in the gaps between his duties at sea. He studied documentation on his phone during port days. He debugged code late at night after evening service. He asked questions, read answers, and slowly built something from nothing.</p>
+                <p>He started learning React Native — a framework for building Android and iOS applications — in the
+                    gaps between his duties at sea. He studied documentation on his phone during port days. He debugged
+                    code late at night after evening service. He asked questions, read answers, and slowly built
+                    something from nothing.</p>
 
                 <p>The result is ShipsTime.</p>
 
                 <h2>What ShipsTime Does</h2>
 
-                <p>At its core, ShipsTime is a clock. But describing it that way is like describing a ship as a boat.</p>
+                <p>At its core, ShipsTime is a clock. But describing it that way is like describing a ship as a boat.
+                </p>
 
-                <p>The application maintains accurate ship time independent of the phone's system clock. This sounds simple. It is not. Phones synchronize their clocks with network time servers, adjust automatically for time zones, and can be corrected manually by users. Any of these events can silently corrupt a naive time implementation. ShipsTime solves this with an elapsed realtime anchor — a technique that measures time from a fixed point using the device's monotonic clock, which cannot be adjusted by network sync or user intervention. Ship time stays accurate through reboots, time zone crossings, and cellular handoffs.</p>
+                <p>The application maintains accurate ship time independent of the phone's system clock. This sounds
+                    simple. It is not. Phones synchronize their clocks with network time servers, adjust automatically
+                    for time zones, and can be corrected manually by users. Any of these events can silently corrupt a
+                    naive time implementation. ShipsTime solves this with an elapsed realtime anchor — a technique that
+                    measures time from a fixed point using the device's monotonic clock, which cannot be adjusted by
+                    network sync or user intervention. Ship time stays accurate through reboots, time zone crossings,
+                    and cellular handoffs.</p>
 
-                <p>The application also manages scheduled time changes. When a ship adjusts its clocks — typically at 02:00, silently, while most of the crew sleeps — ShipsTime detects the scheduled change, notifies crew members the evening before, and applies the shift automatically. No missed alarms. No confusion about whether the new time has taken effect.</p>
+                <p>The application also manages scheduled time changes. When a ship adjusts its clocks — typically at
+                    02:00, silently, while most of the crew sleeps — ShipsTime detects the scheduled change, notifies
+                    crew members the evening before, and applies the shift automatically. No missed alarms. No confusion
+                    about whether the new time has taken effect.</p>
 
-                <p>Beyond timekeeping, ShipsTime has grown into something more ambitious: a personal daily assistant for crew members.</p>
+                <p>Beyond timekeeping, ShipsTime has grown into something more ambitious: a personal daily assistant for
+                    crew members.</p>
 
-                <p>The HUPS system — Head's Up Personal Schedule — lets crew members build a shift schedule that spans their entire contract, layered with events, reminders, and notifications. A crew member can set their work shifts once and have them populated automatically across every sailing day until the end of the voyage. Each shift can have its own notification style — a full alarm for the morning shift, a soft notification for the afternoon. The system speaks in plain language: "Your afternoon shift starts in 15 minutes — heads up."</p>
+                <p>The HUPS system — Head's Up Personal Schedule — lets crew members build a shift schedule that spans
+                    their entire contract, layered with events, reminders, and notifications. A crew member can set
+                    their work shifts once and have them populated automatically across every sailing day until the end
+                    of the voyage. Each shift can have its own notification style — a full alarm for the morning shift,
+                    a soft notification for the afternoon. The system speaks in plain language: "Your afternoon shift
+                    starts in 15 minutes — heads up."</p>
 
-                <p>The home screen feeds live contextual information: the current exchange rate between US dollars and the crew member's home currency, weather at the next port, whether there is a Walmart or Ross near the dock in port. A contract countdown tells crew members how many days remain until they go home, with messages that shift in tone as the number decreases — encouraging at the start, urgent at the end, celebratory on the final day.</p>
+                <p>The home screen feeds live contextual information: the current exchange rate between US dollars and
+                    the crew member's home currency, weather at the next port, whether there is a Walmart or Ross near
+                    the dock in port. A contract countdown tells crew members how many days remain until they go home,
+                    with messages that shift in tone as the number decreases — encouraging at the start, urgent at the
+                    end, celebratory on the final day.</p>
 
-                <p>The application knows where the ship is, where it is going, and when it will arrive. It knows the crew member's name, department, nationality, and contract end date. It uses all of this to surface information that is relevant, timely, and occasionally funny.</p>
+                <p>The application knows where the ship is, where it is going, and when it will arrive. It knows the
+                    crew member's name, department, nationality, and contract end date. It uses all of this to surface
+                    information that is relevant, timely, and occasionally funny.</p>
 
                 <h2>Finding Your Ship — and the Ships Around You</h2>
 
                 <p>One of the features Edwin is most proud of is Ship Lookup.</p>
 
-                <p>Crew members spend their careers moving between vessels — signing on to one ship, signing off, then joining another months later. Passengers book voyages months in advance and want to know exactly where their ship will be and when. Ship Lookup lets anyone search any vessel by name and explore its full voyage itinerary across multiple sailings — ports, arrival times, departure windows, and the days at sea in between.</p>
+                <p>Crew members spend their careers moving between vessels — signing on to one ship, signing off, then
+                    joining another months later. Passengers book voyages months in advance and want to know exactly
+                    where their ship will be and when. Ship Lookup lets anyone search any vessel by name and explore its
+                    full voyage itinerary across multiple sailings — ports, arrival times, departure windows, and the
+                    days at sea in between.</p>
 
                 <p>But Edwin went further.</p>
 
-                <p>Ships Meet is a feature built from a question every crew member has asked at some point: will my ship and another be in the same port at the same time? For crew members with friends or family on other vessels, this question matters enormously. A shared port day — even a few hours in the same harbor — is a rare chance to connect with people you might not see for months.</p>
+                <p>Ships Meet is a feature built from a question every crew member has asked at some point: will my ship
+                    and another be in the same port at the same time? For crew members with friends or family on other
+                    vessels, this question matters enormously. A shared port day — even a few hours in the same harbor —
+                    is a rare chance to connect with people you might not see for months.</p>
 
-                <p>Ships Meet searches the itineraries of two vessels simultaneously and identifies every port where they overlap, along with the times and windows where a meeting is actually possible.</p>
+                <p>Ships Meet searches the itineraries of two vessels simultaneously and identifies every port where
+                    they overlap, along with the times and windows where a meeting is actually possible.</p>
 
-                <p>Ship Buddy, currently in development, will take this further — a dedicated space for crew members to connect with friends on other ships, track their movements, and coordinate meetups across the fleet. In an industry where your closest friends are scattered across dozens of vessels and multiple ocean basins, it is a feature that addresses a loneliness that the industry rarely acknowledges.</p>
+                <p>Ship Buddy, currently in development, will take this further — a dedicated space for crew members to
+                    connect with friends on other ships, track their movements, and coordinate meetups across the fleet.
+                    In an industry where your closest friends are scattered across dozens of vessels and multiple ocean
+                    basins, it is a feature that addresses a loneliness that the industry rarely acknowledges.</p>
 
                 <h2>The Technical Reality</h2>
 
                 <p>Building ShipsTime required solving problems that have no obvious solutions.</p>
 
-                <p>Native Android alarm reliability — ensuring that alarms fire correctly after the phone has been rebooted, the app has been swiped away, or the device has entered deep sleep — required writing Kotlin code that registers with Android's AlarmManager at the system level. Getting notifications to fire precisely at ship time, not phone time, required the elapsed realtime model described above.</p>
+                <p>Native Android alarm reliability — ensuring that alarms fire correctly after the phone has been
+                    rebooted, the app has been swiped away, or the device has entered deep sleep — required writing
+                    Kotlin code that registers with Android's AlarmManager at the system level. Getting notifications to
+                    fire precisely at ship time, not phone time, required the elapsed realtime model described above.
+                </p>
 
-                <p>The application's port guide — a database of 100 cruise ports covering Alaska, the Caribbean, the Mediterranean, Northern Europe, Asia Pacific, and beyond — was built from scratch, with entries for each port's significance, attractions, shopping options, budget stores, transport, and crew-specific tips.</p>
+                <p>The application's port guide — a database of 100 cruise ports covering Alaska, the Caribbean, the
+                    Mediterranean, Northern Europe, Asia Pacific, and beyond — was built from scratch, with entries for
+                    each port's significance, attractions, shopping options, budget stores, transport, and crew-specific
+                    tips.</p>
 
-                <p>The widget that sits on the Android home screen updates independently, reading ship time from shared storage and displaying the current time, weather, and scheduled changes without requiring the application to be open.</p>
+                <p>The widget that sits on the Android home screen updates independently, reading ship time from shared
+                    storage and displaying the current time, weather, and scheduled changes without requiring the
+                    application to be open.</p>
 
-                <p>The Ships Meet feature is powered by a backend service running in Google Cloud, capable of cross-referencing the itineraries of any two vessels in the global fleet and identifying shared port windows with precision.</p>
+                <p>The Ships Meet feature is powered by a backend service running in Google Cloud, capable of
+                    cross-referencing the itineraries of any two vessels in the global fleet and identifying shared port
+                    windows with precision.</p>
 
                 <p>All of this was built by one person, between shifts, at sea.</p>
 
                 <h2>Who It Is For</h2>
 
-                <p>ShipsTime is designed primarily for cruise ship crew — the hundreds of thousands of people who live and work at sea for months at a time, far from home, operating on a time system that the rest of the world does not share.</p>
+                <p>ShipsTime is designed primarily for cruise ship crew — the hundreds of thousands of people who live
+                    and work at sea for months at a time, far from home, operating on a time system that the rest of the
+                    world does not share.</p>
 
-                <p>But Edwin has also built it to be useful for passengers — guests who want to track ship time, set alarms for port arrivals, look up their ship's full itinerary, or find out when a friend's vessel will be in the same port.</p>
+                <p>But Edwin has also built it to be useful for passengers — guests who want to track ship time, set
+                    alarms for port arrivals, look up their ship's full itinerary, or find out when a friend's vessel
+                    will be in the same port.</p>
 
-                <p>The application is free. Edwin plans to introduce optional paid features for crew members who want advanced capabilities, while keeping the core functionality accessible to everyone.</p>
+                <p>The application is free. Edwin plans to introduce optional paid features for crew members who want
+                    advanced capabilities, while keeping the core functionality accessible to everyone.</p>
 
                 <h2>What Comes Next</h2>
 
-                <p>ShipsTime is approaching its first public release on the Google Play Store. The codebase is clean. The core features are stable. The alarms fire correctly.</p>
+                <p>ShipsTime is approaching its first public release on the Google Play Store. The codebase is clean.
+                    The core features are stable. The alarms fire correctly.</p>
 
-                <p>Edwin continues to develop the application at sea, building features in the hours between duties, testing them on his personal device, and pushing updates to a repository that follows the ship wherever it goes.</p>
+                <p>Edwin continues to develop the application at sea, building features in the hours between duties,
+                    testing them on his personal device, and pushing updates to a repository that follows the ship
+                    wherever it goes.</p>
 
                 <p>He is, in the truest sense, his own best user.</p>
 
-                <blockquote>"I built this because I needed it," he says. "I think a lot of people on ships need it too. They just don't know it exists yet."</blockquote>
+                <blockquote>"I built this because I needed it," he says. "I think a lot of people on ships need it too.
+                    They just don't know it exists yet."</blockquote>
 
                 <p>They will.</p>
 
-                <p class="meta" style="margin-top:40px;">ShipsTime is an independent app created by Edwin Vallejos. It is not affiliated with, endorsed by, or connected to any cruise line or shipping company. My views do not necessarily reflect the views of my employer.</p>
+                <p class="meta" style="margin-top:40px;">ShipsTime is an independent app created by Edwin Vallejos. It
+                    is not affiliated with, endorsed by, or connected to any cruise line or shipping company. My views
+                    do not necessarily reflect the views of my employer.</p>
             </article>
         </div>
     </section>
@@ -151,7 +228,8 @@
             </div>
             <p class="footer__built">Built by Edwin Vallejos &middot; At Sea &middot; Alaska</p>
             <p class="footer__disclaimer">
-                ShipsTime is an independent app created by Edwin Vallejos. It is not affiliated with, endorsed by, or connected to any cruise line or shipping company.<br>
+                ShipsTime is an independent app created by Edwin Vallejos. It is not affiliated with, endorsed by, or
+                connected to any cruise line or shipping company.<br>
                 My views do not necessarily reflect the views of my employer.
             </p>
         </div>
@@ -159,4 +237,5 @@
 
     <script src="js/main.js"></script>
 </body>
+
 </html>

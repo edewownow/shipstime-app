@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partnerships — ShipsTime</title>
+    <meta name="description"
+        content="Cruise lines and maritime brands: open a partnership conversation with ShipsTime — the personal ship time assistant for cruise crew.">
+    <meta name="keywords"
+        content="cruise ship time, ship time app, cruise crew app, maritime partnership, cruise line partnership, ship time Android">
+    <meta name="author" content="Edwin Vallejos">
+    <meta property="og:title" content="Partnerships — ShipsTime">
+    <meta property="og:description"
+        content="Cruise lines, let's talk. Open a partnership conversation with ShipsTime.">
+    <meta property="og:url" content="https://shipstime.app/partners.html">
+    <meta property="og:image" content="https://shipstime.app/assets/shipstime-og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:image" content="https://shipstime.app/assets/shipstime-og.png" />
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://shipstime.app/partners.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Partners-only: form styling built from site tokens */
+        .partner-form {
+            display: grid;
+            gap: 18px;
+            text-align: left;
+            max-width: 620px;
+            margin: 0 auto;
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: 38px;
+            box-shadow: var(--shadow-soft);
+        }
+        .partner-form .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+        .partner-form label {
+            display: block;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--ink-soft);
+            margin-bottom: 6px;
+        }
+        .partner-form input,
+        .partner-form textarea {
+            width: 100%;
+            padding: 12px 14px;
+            border-radius: 11px;
+            border: 1px solid var(--line);
+            background: var(--cream);
+            color: var(--ink);
+            font-size: 1rem;
+            font-family: var(--sans);
+        }
+        .partner-form input:focus,
+        .partner-form textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+            background: var(--white);
+        }
+        .partner-form textarea { min-height: 110px; resize: vertical; }
+        .partner-form .form-note {
+            font-size: 0.8rem;
+            color: var(--ink-soft);
+            margin: 0;
+        }
+        .form-msg {
+            display: none;
+            padding: 13px 15px;
+            border-radius: 11px;
+            font-size: 0.92rem;
+            font-weight: 600;
+            margin: 0;
+        }
+        .form-msg.ok {
+            display: block;
+            background: rgba(109, 215, 255, 0.16);
+            border: 1px solid rgba(109, 215, 255, 0.4);
+            color: var(--navy);
+        }
+        .partner-or {
+            text-align: center;
+            color: var(--ink-soft);
+            font-size: 0.95rem;
+            margin-top: 26px;
+        }
+        .partner-or a { color: var(--gold); font-weight: 600; }
+        @media (max-width: 560px) {
+            .partner-form { padding: 28px 22px; }
+            .partner-form .grid-2 { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="nav">
+        <div class="nav__inner">
+            <a href="index.html" class="nav__brand"><span class="nav__mark"></span>ShipsTime</a>
+            <button class="nav__toggle" aria-label="Menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav__links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="support.html">Support</a></li>
+                <li><a href="partners.html" class="active">Partners</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-head">
+        <div class="container">
+            <p class="eyebrow">Partnerships</p>
+            <h1>Let's work together</h1>
+            <p>ShipsTime is the personal ship time assistant for cruise crew. Whether you're a cruise line, a
+                maritime company, a travel brand, or anyone who wants to reach and support life at sea — we'd love
+                to talk.</p>
+        </div>
+    </header>
+
+    <section class="section section--cream">
+        <div class="container">
+            <form class="partner-form" id="partnerForm">
+                <div class="grid-2">
+                    <div>
+                        <label for="name">Your name</label>
+                        <input id="name" name="name" type="text" required placeholder="Jane Smith" />
+                    </div>
+                    <div>
+                        <label for="company">Company / organization</label>
+                        <input id="company" name="company" type="text" required placeholder="Your company or brand" />
+                    </div>
+                </div>
+                <div>
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" required placeholder="you@company.com" />
+                </div>
+                <div>
+                    <label for="message">Message <span style="font-weight:400;color:var(--ink-soft)">(optional)</span></label>
+                    <textarea id="message" name="message" placeholder="A short note, if you'd like…"></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center">Get in touch →</button>
+                <p class="form-note">Your details go straight to our email — we only use them to reply to you.</p>
+                <p class="form-msg" id="formMsg" role="status"></p>
+            </form>
+            <p class="partner-or">Prefer email? Reach us at <a href="mailto:edwinshipstime@gmail.com">edwinshipstime@gmail.com</a></p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <span class="footer__brand">ShipsTime</span>
+                <ul class="footer__links">
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="support.html">Support</a></li>
+                    <li><a href="privacy.html">Privacy</a></li>
+                </ul>
+            </div>
+            <p class="footer__built">Built by Edwin Vallejos &middot; At Sea &middot; Alaska</p>
+            <p class="footer__disclaimer">
+                ShipsTime is an independent app created by Edwin Vallejos. It is not affiliated with, endorsed by, or
+                connected to any cruise line or shipping company.<br>
+                My views do not necessarily reflect the views of my employer.
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Partnership form → mailto
+        (function () {
+            var form = document.getElementById('partnerForm');
+            var msg = document.getElementById('formMsg');
+            var TO = 'edwinshipstime@gmail.com';
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                var name = (document.getElementById('name').value || '').trim();
+                var company = (document.getElementById('company').value || '').trim();
+                var email = (document.getElementById('email').value || '').trim();
+                var message = (document.getElementById('message').value || '').trim();
+                var subject = 'Partnership enquiry — ' + (company || name || 'ShipsTime');
+                var body =
+                    'Name: ' + name + '\n' +
+                    'Company / organization: ' + company + '\n' +
+                    'Email: ' + email + '\n\n' +
+                    'Message:\n' + (message || '(none)') + '\n';
+                var link = 'mailto:' + TO +
+                    '?subject=' + encodeURIComponent(subject) +
+                    '&body=' + encodeURIComponent(body);
+                window.location.href = link;
+                msg.className = 'form-msg ok';
+                msg.textContent = 'Opening your email app… If nothing happens, email ' + TO + ' directly.';
+            });
+        })();
+    </script>
+</body>
+
+</html>
