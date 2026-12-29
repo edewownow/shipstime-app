@@ -7,13 +7,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ShipsTime — Ship Time for Cruise Crew</title>
     <meta name="description"
-        content="ShipsTime — accurate ship time for cruise ship crew. Alarms, HUPS schedule, port guides, Ships Meet and more. Free on Google Play.">
+        content="ShipsTime — accurate ship time for cruise ship crew. Alarms, HUPS schedule, port guides and more. Core features free.">
     <meta name="keywords"
         content="cruise ship time, ship time app, cruise crew app, maritime app, ship alarm, cruise schedule, ship time Android, cruise ship crew tools">
     <meta name="author" content="Edwin Vallejos">
     <meta property="og:title" content="ShipsTime — Ship Time for Cruise Crew">
     <meta property="og:description"
-        content="The personal ship time assistant for cruise ship crew. Free on Google Play.">
+        content="The personal ship time assistant for cruise ship crew. Core features free.">
     <meta property="og:url" content="https://shipstime.app">
     <meta property="og:image" content="https://shipstime.app/assets/shipstime-og.png" />
     <meta property="og:image:width" content="1200" />
@@ -21,11 +21,6 @@
     <meta name="twitter:image" content="https://shipstime.app/assets/shipstime-og.png" />
     <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="https://shipstime.app">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <script type="application/ld+json">
     {
@@ -51,11 +46,13 @@
 
 <body>
 
+    <a class="skip-link" href="#main">Skip to main content</a>
+
     <!-- Navigation -->
     <nav class="nav">
         <div class="nav__inner">
             <a href="index.html" class="nav__brand"><span class="nav__mark"></span>ShipsTime</a>
-            <button class="nav__toggle" aria-label="Menu" aria-expanded="false">
+            <button class="nav__toggle" type="button" aria-label="Menu" aria-controls="navLinks" aria-expanded="false">
                 <span></span><span></span><span></span>
             </button>
             <ul class="nav__links" id="navLinks">
@@ -68,6 +65,8 @@
         </div>
     </nav>
 
+    <main id="main">
+
     <!-- Hero -->
     <header class="hero">
         <div class="container hero__grid">
@@ -75,20 +74,19 @@
                 <p class="eyebrow">For life at sea</p>
                 <h1>Your Ship.<br>Your Time.</h1>
                 <p class="hero__sub">The personal time assistant for cruise ship crew. Accurate ship time, smart alarms,
-                    and a daily heads-up built for life at sea.</p>
+                    and a daily heads-up built for life at sea. Android, in testing now.</p>
                 <div class="btn-row">
-                    <a href="#" class="btn btn--primary"><span class="play-glyph">&#9658;</span> Download on Google
-                        Play</a>
+                    <a href="mailto:edwinshipstime@gmail.com?subject=Join%20the%20ShipsTime%20test" class="btn btn--primary">Ask to join the test</a>
                     <a href="#features" class="btn btn--ghost">Learn more</a>
                 </div>
             </div>
             <div class="hero__phone">
-                <div class="phone">
+                <div class="phone" role="img" aria-label="Example ShipsTime screen: ship time 06:12, a shift reminder at 07:00 and a port day in Ketchikan">
                     <div class="phone__screen">
                         <div class="phone__eyebrow">Ship Time</div>
                         <div class="phone__ship">At Sea</div>
                         <div class="phone__clock">06:12</div>
-                        <div class="phone__date">Tuesday, 31 May</div>
+                        <div class="phone__date">Sunday, 31 May</div>
                         <div class="phone__divider"></div>
                         <div class="phone__label">HUPS — Today</div>
                         <div class="phone__row"><span class="phone__dot"></span> Your morning shift starts at 07:00
@@ -112,22 +110,22 @@
             </div>
             <div class="grid-3">
                 <div class="card">
-                    <div class="card__icon">&#9201;</div>
+                    <div class="card__icon" aria-hidden="true">&#9201;</div>
                     <h3>Ship Time</h3>
-                    <p>Accurate ship time that survives reboots, time zone crossings, and network corrections. Built on
-                        elapsed realtime — not your phone clock.</p>
+                    <p>Ship time built to hold through time zone crossings and network corrections, kept apart from your
+                        phone's clock.</p>
                 </div>
                 <div class="card">
-                    <div class="card__icon">&#128203;</div>
+                    <div class="card__icon" aria-hidden="true">&#128203;</div>
                     <h3>HUPS Schedule</h3>
-                    <p>Head's Up Personal Schedule. Set your shifts once, get notified before each one. Currency,
+                    <p>Head's Up Personal Schedule. Set your shifts for the cruise, get notified before each one. Currency,
                         weather, port info — all in one daily feed.</p>
                 </div>
                 <div class="card">
-                    <div class="card__icon">&#9875;</div>
-                    <h3>Ships Meet</h3>
-                    <p>Find out when your ship and another share the same port. Connect with crew on other vessels
-                        across the fleet.</p>
+                    <div class="card__icon" aria-hidden="true">&#9200;</div>
+                    <h3>Ship-Time Alarms</h3>
+                    <p>Alarms and timers set in ship time, not phone time, so a time zone change on your phone does not
+                        move your wake-up call.</p>
                 </div>
             </div>
         </div>
@@ -142,22 +140,22 @@
             </div>
             <div class="steps">
                 <div class="step">
-                    <div class="step__num"></div>
+                    <div class="step__num" aria-hidden="true"></div>
                     <h3>Set your ship</h3>
                     <p>Pick your vessel and set the current ship time.</p>
                 </div>
                 <div class="step">
-                    <div class="step__num"></div>
+                    <div class="step__num" aria-hidden="true"></div>
                     <h3>Ship time stays accurate</h3>
-                    <p>It holds true through reboots, time changes, and time zones.</p>
+                    <p>It is built to hold through time changes and time zones.</p>
                 </div>
                 <div class="step">
-                    <div class="step__num"></div>
+                    <div class="step__num" aria-hidden="true"></div>
                     <h3>Add your schedule</h3>
                     <p>Build your shifts, events, and reminders in HUPS.</p>
                 </div>
                 <div class="step">
-                    <div class="step__num"></div>
+                    <div class="step__num" aria-hidden="true"></div>
                     <h3>Get heads-up alerts</h3>
                     <p>Friendly notifications before every shift and event.</p>
                 </div>
@@ -170,19 +168,18 @@
         <div class="container portband__grid">
             <div>
                 <p class="eyebrow">Port guide</p>
-                <div class="bignum">100</div>
-                <h2 style="margin-top:8px;">ports. Every detail.</h2>
-                <p class="lead" style="margin:0;">Significance, attractions, budget stores, and crew-specific tips for
-                    the world's top cruise ports — from Alaska to the Mediterranean.</p>
+                <h2 style="margin-top:8px;">Know the port before you step off</h2>
+                <p class="lead" style="margin:0;">A short introduction, top sights, nearby shops, free wifi spots and
+                    transport for the ports on your voyage. Built from OpenStreetMap and Wikipedia, so check opening
+                    times locally.</p>
             </div>
             <div>
                 <div class="tag-row">
-                    <span class="tag">Significance</span>
-                    <span class="tag">Attractions</span>
-                    <span class="tag">Budget stores</span>
-                    <span class="tag">Crew tips</span>
+                    <span class="tag">Introduction</span>
+                    <span class="tag">Top sights</span>
+                    <span class="tag">Shops nearby</span>
+                    <span class="tag">Free wifi</span>
                     <span class="tag">Transport</span>
-                    <span class="tag">Shopping</span>
                 </div>
             </div>
         </div>
@@ -192,15 +189,18 @@
     <section class="section section--cream center">
         <div class="container">
             <p class="eyebrow">Get ShipsTime</p>
-            <h2>Built for crew. Free forever.</h2>
-            <p class="lead">Download ShipsTime and keep ship time in your pocket — wherever the voyage takes you.</p>
+            <h2>Built for crew. Core features stay free.</h2>
+            <p class="lead">ShipsTime is in closed testing on Google Play. Email Edwin to ask for an invitation.</p>
             <div class="btn-row btn-row--center">
-                <a href="#" class="btn btn--play"><span class="play-glyph">&#9658;</span> Download on Google Play</a>
+                <a href="mailto:edwinshipstime@gmail.com?subject=Join%20the%20ShipsTime%20test" class="btn btn--play">Ask to join the test</a>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
+
+    </main>
+
     <footer class="footer">
         <div class="container">
             <div class="footer__top">
@@ -210,9 +210,10 @@
                     <li><a href="about.html">About</a></li>
                     <li><a href="support.html">Support</a></li>
                     <li><a href="privacy.html">Privacy</a></li>
+                    <li><a href="terms.html">Terms</a></li>
                 </ul>
             </div>
-            <p class="footer__built">Built by Edwin Vallejos &middot; At Sea &middot; Alaska</p>
+            <p class="footer__built">Built by Edwin Vallejos &middot; At Sea &middot; Alaska &middot; <a href="mailto:edwinshipstime@gmail.com" style="color:inherit;text-decoration:underline">edwinshipstime@gmail.com</a></p>
             <p class="footer__disclaimer">
                 ShipsTime is an independent app created by Edwin Vallejos. It is not affiliated with, endorsed by, or
                 connected to any cruise line or shipping company.<br>

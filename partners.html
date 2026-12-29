@@ -20,11 +20,6 @@
     <meta name="twitter:image" content="https://shipstime.app/assets/shipstime-og.png" />
     <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="https://shipstime.app/partners.html">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <style>
         /* Partners-only: form styling built from site tokens */
@@ -64,9 +59,7 @@
             font-family: var(--sans);
         }
         .partner-form input:focus,
-        .partner-form textarea:focus {
-            outline: none;
-            border-color: var(--gold);
+        .partner-form textarea:focus {            border-color: var(--gold);
             background: var(--white);
         }
         .partner-form textarea { min-height: 110px; resize: vertical; }
@@ -95,7 +88,7 @@
             font-size: 0.95rem;
             margin-top: 26px;
         }
-        .partner-or a { color: var(--gold); font-weight: 600; }
+        .partner-or a { color: var(--gold-text); text-decoration: underline; font-weight: 600; }
         @media (max-width: 560px) {
             .partner-form { padding: 28px 22px; }
             .partner-form .grid-2 { grid-template-columns: 1fr; }
@@ -105,10 +98,12 @@
 
 <body>
 
+    <a class="skip-link" href="#main">Skip to main content</a>
+
     <nav class="nav">
         <div class="nav__inner">
             <a href="index.html" class="nav__brand"><span class="nav__mark"></span>ShipsTime</a>
-            <button class="nav__toggle" aria-label="Menu" aria-expanded="false">
+            <button class="nav__toggle" type="button" aria-label="Menu" aria-controls="navLinks" aria-expanded="false">
                 <span></span><span></span><span></span>
             </button>
             <ul class="nav__links" id="navLinks">
@@ -120,6 +115,8 @@
             </ul>
         </div>
     </nav>
+
+    <main id="main">
 
     <header class="page-head">
         <div class="container">
@@ -137,28 +134,30 @@
                 <div class="grid-2">
                     <div>
                         <label for="name">Your name</label>
-                        <input id="name" name="name" type="text" required placeholder="Jane Smith" />
+                        <input id="name" name="name" type="text" autocomplete="name" required placeholder="Jane Smith" />
                     </div>
                     <div>
                         <label for="company">Company / organization</label>
-                        <input id="company" name="company" type="text" required placeholder="Your company or brand" />
+                        <input id="company" name="company" type="text" autocomplete="organization" required placeholder="Your company or brand" />
                     </div>
                 </div>
                 <div>
                     <label for="email">Email</label>
-                    <input id="email" name="email" type="email" required placeholder="you@company.com" />
+                    <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@company.com" />
                 </div>
                 <div>
                     <label for="message">Message <span style="font-weight:400;color:var(--ink-soft)">(optional)</span></label>
                     <textarea id="message" name="message" placeholder="A short note, if you'd like…"></textarea>
                 </div>
-                <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center">Get in touch →</button>
-                <p class="form-note">Your details go straight to our email — we only use them to reply to you.</p>
+                <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center">Open email with these details</button>
+                <p class="form-note">This opens your own email app with the message filled in. Nothing is stored on this website, and we use your details only to reply. See the <a href="privacy.html">privacy policy</a>.</p>
                 <p class="form-msg" id="formMsg" role="status"></p>
             </form>
             <p class="partner-or">Prefer email? Reach us at <a href="mailto:edwinshipstime@gmail.com">edwinshipstime@gmail.com</a></p>
         </div>
     </section>
+
+    </main>
 
     <footer class="footer">
         <div class="container">
@@ -169,9 +168,10 @@
                     <li><a href="about.html">About</a></li>
                     <li><a href="support.html">Support</a></li>
                     <li><a href="privacy.html">Privacy</a></li>
+                    <li><a href="terms.html">Terms</a></li>
                 </ul>
             </div>
-            <p class="footer__built">Built by Edwin Vallejos &middot; At Sea &middot; Alaska</p>
+            <p class="footer__built">Built by Edwin Vallejos &middot; At Sea &middot; Alaska &middot; <a href="mailto:edwinshipstime@gmail.com" style="color:inherit;text-decoration:underline">edwinshipstime@gmail.com</a></p>
             <p class="footer__disclaimer">
                 ShipsTime is an independent app created by Edwin Vallejos. It is not affiliated with, endorsed by, or
                 connected to any cruise line or shipping company.<br>
