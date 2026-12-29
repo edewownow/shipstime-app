@@ -153,11 +153,11 @@ img { max-width: 100%; display: block; }
     border-color: var(--line);
 }
 .btn--ghost:hover { border-color: var(--gold-text); color: var(--gold-text); }
-.section--navy .btn--ghost {
+.hero .btn--ghost, .section--navy .btn--ghost {
     color: var(--cream);
     border-color: var(--line-on-navy);
 }
-.section--navy .btn--ghost:hover { color: var(--cyan); border-color: var(--cyan); }
+.hero .btn--ghost:hover, .section--navy .btn--ghost:hover { color: var(--cyan); border-color: var(--cyan); }
 
 .btn .play-glyph { font-size: 1.1rem; line-height: 1; }
 
