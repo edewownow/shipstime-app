@@ -340,6 +340,40 @@ img { max-width: 100%; display: block; }
 .phone__dot--gold { background: var(--gold); }
 .phone__dot--cream { background: rgba(245,240,232,0.5); }
 
+.hero__phone-img {
+    width: 302px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 40px;
+    box-shadow: 0 40px 84px rgba(0, 0, 0, 0.5);
+}
+
+.app-showcase {
+    margin: 0 auto 48px;
+    max-width: 1000px;
+    text-align: center;
+}
+.app-showcase--home {
+    margin: 56px auto 0;
+}
+.app-showcase--article {
+    margin: 28px 0 32px;
+    max-width: 100%;
+}
+.app-showcase__img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    border: 1px solid rgba(13, 37, 64, 0.14);
+    box-shadow: var(--shadow);
+}
+.app-showcase__caption {
+    margin-top: 12px;
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+}
+
 /* ---------- Feature cards ---------- */
 .grid-3 {
     display: grid;
