@@ -74,7 +74,7 @@ p { margin: 0 0 1.1em; }
 a { color: var(--navy); text-decoration: none; transition: color 0.18s ease; }
 a:hover { color: var(--gold-text); }
 
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 
 .container {
     width: 100%;
