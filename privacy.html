@@ -58,24 +58,31 @@
         <div class="container">
             <div class="prose">
                 <p class="meta">
-                    Effective date: December 28, 2026<br>
+                    Effective date: December 31, 2026<br>
                     App: ShipsTime &nbsp;&middot;&nbsp; Developer: Edwin Vallejos, Philippines<br>
                     Privacy contact: <a href="mailto:edwinshipstime@gmail.com">edwinshipstime@gmail.com</a>
                 </p>
 
                 <h2>The short version</h2>
                 <p>Your profile, schedule, diary, photos and videos stay on your phone unless you choose to share them. To
-                    show live information, ShipsTime sends ship names and the names and map positions of ports to online services.
+                    show live information, ShipsTime sends your ship's name, what you type when searching for a ship, and the names and map positions of ports to online services.
                     There is no account and no advertising, and we do not sell data.</p>
 
                 <h2>Stored on your phone</h2>
                 <p>We do not receive any of this:</p>
                 <ul>
-                    <li>Profile: name, date of birth, department, nationality, where you live, sign-off date and photo.
-                        Where you live and the photo are optional.</li>
+                    <li>Profile: name, date of birth, department, the currency you choose to track, where you live, sign-off date and photo.
+                        The currency, where you live and the photo are optional.</li>
                     <li>Alarms, timers, work schedule and reminders.</li>
                     <li>Memories: diary entries, photos, videos, voice-overs, and daily portraits.</li>
                     <li>Your ship, its itinerary and your ship clock settings.</li>
+                    <li>Boards: your ShipsTime ID, posts, comments, custom sub-channels, vouches, buddies, blocked names, reports and points.
+                        Boards are not online yet, so your ShipsTime ID is created and kept only on your phone, with no sign-in. It is
+                        not an online account. You can delete your Boards data at any time under Settings, About, or in your Profile.
+                        This does not touch posts you saved to your own Drops diary, and the app then remembers only that you opted out.</li>
+                    <li>Also kept: the ships you have used the app on, your contract start date, music you add to entries, a random
+                        install ID that never leaves your phone, saved copies of itineraries, port guides, weather and exchange rates
+                        for offline use, and a technical record of ship clock changes.</li>
                 </ul>
 
                 <h2>Sent over the internet</h2>
@@ -83,24 +90,30 @@
                     <li><strong>Itinerary and ship position.</strong> Your ship's name, and what you type when searching for a
                         ship, go to our server on Google Cloud. Versions before 1.9.9 also sent the name of any other ship
                         you looked up. The server gets the answer from public cruise websites, sometimes through Cloudflare.</li>
-                    <li><strong>Port guide.</strong> The names of your current and next ports, and their map
-                        position when known, go to our relay on Cloudflare, which
+                    <li><strong>Port guide.</strong> The names of your current and next ports, and of any port you open in the
+                        app, with their map position when known, go to our relay on Cloudflare, which
                         asks Geoapify (OpenStreetMap data) and Wikipedia.</li>
                     <li><strong>Weather.</strong> The map position of ports on your itinerary, and sometimes the date, goes to
                         Open-Meteo. Your name, your ship and your phone's location are not sent. Open-Meteo sees your
-                        internet address and says it deletes its logs after 90 days. In versions with a Weather switch,
-                        you can turn this off in Settings.</li>
-                    <li><strong>Exchange rates.</strong> Downloaded from open.er-api.com.</li>
+                        internet address and says it deletes its logs after 90 days. Weather is on by default. You can turn it
+                        off in Settings, under Weather, and these requests stop.</li>
+                    <li><strong>Exchange rates.</strong> Downloaded from open.er-api.com. Nothing about you is sent.</li>
                 </ul>
+                <p>These requests are made automatically while the app is open, apart from ship search and opening a port's
+                    information, which happen when you use them. Only weather can be turned off.</p>
                 <p>The services your phone contacts directly (our server, Cloudflare, Open-Meteo and the exchange rate
-                    service) see your internet (IP) address, as any website does. Ship names and IP addresses can appear in
-                    our server's technical logs for a limited time. We use them only to run and protect the service, and we
+                    service) see your internet (IP) address, as any website does. Ship names, ship search text and IP addresses can appear in
+                    our server's technical logs, which are deleted automatically after 30 days. Port names, port positions and IP
+                    addresses can also appear in our relay's logs for a limited time. We do not use IP addresses to work out where
+                    you are. We use them only to run and protect the service, and we
                     do not use them to identify you.</p>
 
                 <h2>Google ML Kit</h2>
                 <p>Scanning a shared itinerary QR code and lining up daily portraits use Google ML Kit. It works on your
-                    phone, and your pictures are not sent to Google by this feature. ML Kit can send Google technical and
-                    usage data about the app and device. See
+                    phone, and your pictures are not sent to Google by this feature. When you use these features, ML Kit sends
+                    Google technical data: device model and Android version, app version, performance and error information, and a
+                    per-installation identifier. Google uses it for diagnostics and usage analytics, sends it over HTTPS and does not
+                    pass it to third parties. See
                     <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a>.
                     ShipsTime uses it to find where a face is in the frame, not to recognise who it is.</p>
 
@@ -111,19 +124,36 @@
                         phone's own camera app.</li>
                     <li><strong>Notifications, exact alarms and full-screen alerts:</strong> to ring on time.</li>
                     <li><strong>Display over other apps:</strong> optional, for the lock screen ship clock.</li>
+                    <li><strong>Storage (Android 9 and older only):</strong> to save a picture or video to your gallery when you press
+                        Save.</li>
                 </ul>
-                <p>ShipsTime does not ask for your phone's location or contacts.</p>
+                <p>ShipsTime does not ask for your phone's location or contacts. The port positions it sends for the port guide
+                    and weather do show roughly where your ship is, so on Google Play this is listed as approximate
+                    location.</p>
 
                 <h2>When you share</h2>
                 <p>Anything you share, export as a backup or save to your gallery leaves the app's private storage. Backup
-                    files are not encrypted, so keep them somewhere safe. Original videos,
-                    including those in a backup, can contain the place where they were recorded. The app or person you send them to handles them
+                    files are not encrypted, so keep them somewhere safe. Original photos and videos,
+                    including those in a backup, can contain the place where they were taken. Videos you edit or mark in ShipsTime have
+                    this removed. The app or person you send them to handles them
                     under their own rules.</p>
 
                 <h2>Keeping and deleting</h2>
-                <p>You can edit or delete entries in the app. Uninstalling removes what is stored inside the app. It does not
-                    remove backups, pictures saved to your gallery, or anything you already shared. Server logs are deleted
-                    automatically after a limited time.</p>
+                <p>You can edit or delete diary entries, alarms and reminders in the app, and change your profile details in
+                    your Profile. A daily portrait can be retaken but not deleted on its own; uninstalling the app, or clearing its
+                    storage in Android Settings, removes it. Uninstalling removes what is stored inside the app. It does not
+                    remove backups, pictures saved to your gallery, or anything you already shared. Our server's logs are deleted
+                    automatically after 30 days, and our relay's logs after a limited time.</p>
+                <p>To ask us to delete data that reached our server or relay, email
+                    <a href="mailto:edwinshipstime@gmail.com">edwinshipstime@gmail.com</a> with the subject "Delete my data" and, if
+                    you can, your ship's name and the dates you used the app. There is no account, so we find your data by those
+                    details. We cannot delete data that Google ML Kit or Open-Meteo hold; see their own policies.</p>
+
+                <h2>Security</h2>
+                <p>Everything the app sends over the internet uses encrypted HTTPS connections. What is stored on your phone stays in
+                    ShipsTime's private storage unless you share it, export a backup or save it to your gallery. Android's automatic
+                    cloud backup is turned off for the app. If you move to a new phone with Android's phone-to-phone transfer, your
+                    ShipsTime data may be copied to it.</p>
 
                 <h2>Your rights</h2>
                 <p>Depending on where you live, privacy law can give you the right to be informed, to see, correct or delete
@@ -138,7 +168,8 @@
                     If you email us, we keep the message only as long as needed to help you.</p>
 
                 <h2>Age</h2>
-                <p>ShipsTime is for adults aged 18 and over. It is not directed at children.</p>
+                <p>ShipsTime is for adults aged 18 and over. It is not directed at children. The app asks for your date of birth at setup
+                    and does not let anyone under 18 continue.</p>
 
                 <h2>Changes</h2>
                 <p>If this policy changes, the new version will be posted here with a new date.</p>
